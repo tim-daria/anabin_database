@@ -1,18 +1,11 @@
 import requests
 import sqlite3
 import time
-import os
 from tqdm import tqdm
 
 DB_NAME = "anabin.db"
 LIMIT = 50  # number of degrees per page
 
-#check if database file exists
-
-if not os.path.exists(DB_NAME):
-    print(f"⚠️ Database file {DB_NAME} not found!")
-else:
-    print(f"✅ Database file found: {DB_NAME}")
 # -----------------------
 # Create the table in database
 # -----------------------
