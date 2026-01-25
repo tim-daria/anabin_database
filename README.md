@@ -1,5 +1,5 @@
 # anabin_database
-Tool for automatically extracting university and institution data and degrees data from the anabin database
+Tool for extracting university, institution and degrees data from the Anabin database.
 
 ## Usage
 
